@@ -175,7 +175,7 @@ def home(posts):
     latest_html = f'<div class="latest"><h2>Latest</h2>{latest}</div>' if latest else ""
     rows = []
     for s in HOME_ROWS:
-        items = [m for m in posts if m.get("section") == s][:4]
+        items = [m for m in posts if m.get("section") == s and m is not lead][:4]
         if items:
             rows.append(f'<section><div class="row-head"><h2>{e(SECTION_NAME[s])}</h2><a href="/{s}/">See all</a></div>'
                         f'<div class="grid">{"".join(card(m) for m in items)}</div></section>')
