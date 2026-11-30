@@ -72,7 +72,7 @@ def load_posts():
         m["url"] = f"/news/{m['slug']}/"
         m["section_name"] = SECTION_NAME.get(m.get("section"), "News")
         posts.append(m)
-    posts.sort(key=lambda m: m["date"], reverse=True)
+    posts.sort(key=lambda m: (m["date"], m.get("priority", 0)), reverse=True)
     return posts
 
 
