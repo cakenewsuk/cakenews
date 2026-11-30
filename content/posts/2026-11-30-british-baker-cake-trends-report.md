@@ -4,6 +4,10 @@ date: 2026-11-30
 priority: 10
 section: business-tips
 summary: The trade magazine is gathering views for its January 2027 cake trends report, and the deadline for contributions is Wednesday.
+image: https://images.unsplash.com/photo-1562023693-ca3a992c9ea6?w=1200&q=80&auto=format&fit=crop
+image_alt: Cake slices on a cake stand with flowers
+image_credit: "Photo: Diana Light on Unsplash (illustrative)"
+image_credit_url: https://unsplash.com/photos/cake-slices-on-cake-stand-beside-cake-server-and-flowers-1vqD5OexDLk
 source_name: British Baker – January 2027 cake trends report
 source_url: https://bakeryinfo.co.uk/feature-synopses/january-2027-cake-trends-report/724975.article
 ---

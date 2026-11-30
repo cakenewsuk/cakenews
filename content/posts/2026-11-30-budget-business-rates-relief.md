@@ -4,6 +4,10 @@ date: 2026-11-30
 priority: 9
 section: industry-news
 summary: From April 2027, qualifying shops in England with a rateable value up to £18,000 will pay no business rates, but trade bodies warn rising staff and running costs still bite.
+image: https://images.unsplash.com/photo-1726981897420-0778c14deedf?w=1200&q=80&auto=format&fit=crop
+image_alt: A bakery display case filled with pastries
+image_credit: "Photo: Declan Sun on Unsplash (illustrative)"
+image_credit_url: https://unsplash.com/photos/a-display-case-filled-with-lots-of-pastries-EjNlELxM98k
 source_name: British Baker
 source_url: https://bakeryinfo.co.uk/finance/budget-measures-do-not-go-nearly-far-enough-to-support-uk-bakeries/725363.article
 ---

@@ -4,6 +4,10 @@ date: 2026-11-30
 priority: 2
 section: events
 summary: The historic sugarcraft event, relaunched in 2025 after a 21-year break, brought bakery students together for three days of masterclasses and mentoring.
+image: https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=1200&q=80&auto=format&fit=crop
+image_alt: A pink and white decorated cake
+image_credit: "Photo: Katie Rosario on Unsplash (illustrative)"
+image_credit_url: https://unsplash.com/photos/pink-and-white-cake-on-white-ceramic-plate-QNyRp21hb5I
 source_name: British Baker
 source_url: https://bakeryinfo.co.uk/events/netflix-cake-show-star-among-mentors-of-students-at-2026-renshaw-cup/721078.article
 ---

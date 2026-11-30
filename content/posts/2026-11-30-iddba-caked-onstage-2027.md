@@ -4,6 +4,10 @@ date: 2026-11-30
 priority: 3
 section: competitions
 summary: A live three-tier cake competition for retail cake decorators in the US, with portfolios due by 19 February 2027.
+image: https://images.unsplash.com/photo-1786114352364-b354a97bfbce?w=1200&q=80&auto=format&fit=crop
+image_alt: A decorator piping cream onto cakes
+image_credit: "Photo: tommao wang on Unsplash (illustrative)"
+image_credit_url: https://unsplash.com/photos/person-piping-cream-onto-cakes-I-13tOWZMxc
 source_name: ESM Magazine
 source_url: https://www.esmmagazine.com/retail/iddba-2027-applications-now-open-for-caked-onstage-326302
 ---

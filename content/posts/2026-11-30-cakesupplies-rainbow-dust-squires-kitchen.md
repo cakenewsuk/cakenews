@@ -4,6 +4,10 @@ date: 2026-11-30
 priority: 5
 section: industry-news
 summary: The two British brands will now reach European wholesalers and resellers through CakeSupplies, with more than 20 new Rainbow Dust products joining its range.
+image: https://images.unsplash.com/photo-1777891749192-46ac48bb7dce?w=1200&q=80&auto=format&fit=crop
+image_alt: A jar of colourful star sprinkles
+image_credit: "Photo: Nicole Almendrada on Unsplash (illustrative)"
+image_credit_url: https://unsplash.com/photos/colorful-star-sprinkles-in-a-jar-with-pearl-sprinkles-mRTtvQvE0j8
 source_name: CakeSupplies
 source_url: https://www.cakesupplies.com/en/news-information/cakesupplies-becomes-the-exclusive-distributor-for-rainbow-dust-and-squires-kitchen
 ---

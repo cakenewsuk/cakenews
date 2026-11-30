@@ -206,7 +206,10 @@ def post_page(m):
     if m.get("image"):
         hero = img(m, "ph hero")
         if m.get("image_credit"):
-            hero += f'<p class="credit">{e(m["image_credit"])}</p>'
+            credit = e(m["image_credit"])
+            if m.get("image_credit_url"):
+                credit = f'<a href="{e(m["image_credit_url"])}" rel="noopener">{credit}</a>'
+            hero += f'<p class="credit">{credit}</p>'
     src = ""
     if m.get("source_url"):
         src = (f'<p class="source">Read the original: <a href="{e(m["source_url"])}" rel="noopener">'

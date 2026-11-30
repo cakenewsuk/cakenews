@@ -4,6 +4,10 @@ date: 2026-11-30
 priority: 4
 section: competitions
 summary: Love Productions is looking for amateur bakers for the next series. Applicants must be 16 or over by 1 January 2027.
+image: https://images.unsplash.com/photo-1549590143-d5855148a9d5?w=1200&q=80&auto=format&fit=crop
+image_alt: Flour being poured beside eggs and a whisk
+image_credit: "Photo: Mae Mu on Unsplash (illustrative)"
+image_credit_url: https://unsplash.com/photos/person-pouring-flour-on-table-beside-eggs-and-whisk-rgRbqFweGF0
 source_name: Edinburgh Evening News
 source_url: https://www.edinburghnews.scotsman.com/your-world/applications-for-the-next-series-of-the-great-british-bake-off-are-now-open-9328201
 ---

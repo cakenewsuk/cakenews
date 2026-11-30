@@ -4,6 +4,10 @@ date: 2026-11-30
 priority: 8
 section: trends
 summary: Matcha shows the strongest growth, heart, vintage and buttercream floral styles are gaining ground, and burn-away cakes have dropped off sharply.
+image: https://images.unsplash.com/photo-1759324351433-c5a1063f8ac6?w=1200&q=80&auto=format&fit=crop
+image_alt: A slice of layered matcha cake
+image_credit: "Photo: James Lo on Unsplash (illustrative)"
+image_credit_url: https://unsplash.com/photos/slice-of-layered-matcha-cake-with-chocolate-drizzle-rcOhNdFL88A
 source_name: Anges de Sucre
 source_url: https://www.angesdesucre.com/blogs/anges-de-sucre/the-top-cake-trends-for-2026-the-ultimate-guide
 ---
