@@ -20,7 +20,7 @@ SITE = {
     "name": "Cake News",
     "url": "https://www.cakenews.co.uk",
     "description": "News, tips and inspiration for UK cake professionals.",
-    "instagram": "",  # e.g. "https://www.instagram.com/yourhandle/" once confirmed
+    "instagram": "https://www.instagram.com/hellocakenews/",
     "kate_site": "https://www.kscakedesign.co.uk",
 }
 
@@ -88,6 +88,7 @@ def layout(title, body, active="", description=None, path="/"):
         f'<a href="{u}"{" class=\"on\" aria-current=\"page\"" if k == active else ""}>{e(n)}</a>' for u, n, k in nav)
     insta = (f'<a class="icon-link" href="{e(SITE["instagram"])}" aria-label="Cake News on Instagram">{INSTA_ICON}</a>'
              if SITE["instagram"] else "")
+    insta_foot = (f'<a href="{e(SITE["instagram"])}">Instagram @hellocakenews</a>' if SITE["instagram"] else "")
     full_title = f"{title} | {SITE['name']}" if title != SITE["name"] else f"{SITE['name']}: {SITE['description']}"
     desc = description or SITE["description"]
     year = dt.date.today().year
@@ -125,7 +126,7 @@ def layout(title, body, active="", description=None, path="/"):
 <footer class="site-footer">
   <div class="wrap foot">
     <span>&copy; {year} Cake News &middot; www.cakenews.co.uk</span>
-    <nav aria-label="Footer"><a href="/about/">About</a><a href="/about/#advertise">Advertise</a><a href="{SITE['kate_site']}">Kate Sartorius Cake Design</a></nav>
+    <nav aria-label="Footer"><a href="/about/">About</a><a href="/about/#advertise">Advertise</a>{insta_foot}<a href="{SITE['kate_site']}">Kate Sartorius Cake Design</a></nav>
   </div>
 </footer>
 </body>
