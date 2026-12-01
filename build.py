@@ -21,7 +21,6 @@ SITE = {
     "url": "https://www.cakenews.co.uk",
     "description": "News, tips and inspiration for UK cake professionals.",
     "instagram": "https://www.instagram.com/hellocakenews/",
-    "kate_site": "https://www.kscakedesign.co.uk",
 }
 
 SECTIONS = [
@@ -35,10 +34,12 @@ SECTIONS = [
 SECTION_NAME = {s: n for s, n, _ in SECTIONS}
 HOME_ROWS = ["new-products", "events", "business-tips"]
 
-LOGO = ('<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" '
-        'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/>'
-        '<path d="M5 20v-6h14v6"/><path d="M7 14v-4h10v4"/><path d="M12 10V7"/>'
-        '<path d="M12 7c-1-1-1-2.5 0-3.5 1 1 1 2.5 0 3.5z"/></svg>')
+LOGO = ('<svg role="img" aria-label="Cake News" width="48" height="48" viewBox="0 0 120 120">'
+        '<circle cx="60" cy="60" r="60" fill="#A12A4E"/><g transform="translate(0 -11)">'
+        '<text x="60" y="76" text-anchor="middle" font-family="\'DM Serif Display\', Georgia, serif" font-size="46" fill="#FFF7F9">CN</text>'
+        '<rect x="24" y="81" width="72" height="6" rx="3" fill="#F3C4D2"/>'
+        '<path d="M53 87 Q60 89 67 87 L64 97 Q60 98.5 56 97 Z" fill="#F3C4D2"/>'
+        '<rect x="46" y="96" width="28" height="6" rx="3" fill="#F3C4D2"/></g></svg>')
 INSTA_ICON = ('<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
               'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/>'
               '<circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>')
@@ -72,7 +73,7 @@ def load_posts():
         m["url"] = f"/news/{m['slug']}/"
         m["section_name"] = SECTION_NAME.get(m.get("section"), "News")
         posts.append(m)
-    posts.sort(key=lambda m: m["date"], reverse=True)
+    posts.sort(key=lambda m: (m["date"], m.get("priority", 0)), reverse=True)
     return posts
 
 
@@ -126,7 +127,7 @@ def layout(title, body, active="", description=None, path="/"):
 <footer class="site-footer">
   <div class="wrap foot">
     <span>&copy; {year} Cake News &middot; www.cakenews.co.uk</span>
-    <nav aria-label="Footer"><a href="/about/">About</a><a href="/about/#advertise">Advertise</a>{insta_foot}<a href="{SITE['kate_site']}">Kate Sartorius Cake Design</a></nav>
+    <nav aria-label="Footer"><a href="/about/">About</a><a href="/about/#advertise">Advertise</a>{insta_foot}</nav>
   </div>
 </footer>
 </body>
@@ -175,7 +176,7 @@ def home(posts):
     latest_html = f'<div class="latest"><h2>Latest</h2>{latest}</div>' if latest else ""
     rows = []
     for s in HOME_ROWS:
-        items = [m for m in posts if m.get("section") == s][:4]
+        items = [m for m in posts if m.get("section") == s and m is not lead][:4]
         if items:
             rows.append(f'<section><div class="row-head"><h2>{e(SECTION_NAME[s])}</h2><a href="/{s}/">See all</a></div>'
                         f'<div class="grid">{"".join(card(m) for m in items)}</div></section>')
@@ -206,7 +207,10 @@ def post_page(m):
     if m.get("image"):
         hero = img(m, "ph hero")
         if m.get("image_credit"):
-            hero += f'<p class="credit">{e(m["image_credit"])}</p>'
+            credit = e(m["image_credit"])
+            if m.get("image_credit_url"):
+                credit = f'<a href="{e(m["image_credit_url"])}" rel="noopener">{credit}</a>'
+            hero += f'<p class="credit">{credit}</p>'
     src = ""
     if m.get("source_url"):
         src = (f'<p class="source">Read the original: <a href="{e(m["source_url"])}" rel="noopener">'
