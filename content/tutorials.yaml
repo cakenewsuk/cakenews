@@ -1,0 +1,178 @@
+# Tutorials directory. Each entry links out to the creator's own page.
+# technique: one of buttercream, fondant, sugar-flowers, piping, drips, stacking, cookies
+# level: beginner, intermediate or advanced
+# uk: true for UK-based creators
+
+- title: Smooth buttercream with sharp edges
+  creator: Sugar & Sparrow
+  technique: buttercream
+  level: beginner
+  description: A clear walkthrough of getting smooth sides and a crisp top edge, from the first coat to the final scrape.
+  url: https://sugarandsparrow.com/smooth-buttercream-cake-tutorial/
+
+- title: The upside-down method for super sharp buttercream edges
+  creator: Sugar Geek Show
+  technique: buttercream
+  level: intermediate
+  description: Ice the cake upside down on a board for a perfectly level top and very sharp edges.
+  url: https://sugargeekshow.com/upside-down-method/
+
+- title: Square buttercream cake with sharp corners
+  creator: Sugar Geek Show
+  technique: buttercream
+  level: advanced
+  description: A method for square buttercream cakes with straight sides and corners that hold their shape.
+  url: https://sugargeekshow.com/square-cake/
+
+- title: Sharp edges on buttercream cakes, two ways
+  creator: Veena Azmanov
+  technique: buttercream
+  level: intermediate
+  description: Two methods for sharp edges, including a top-board method and advice for warm kitchens.
+  url: https://veenaazmanov.com/sharp-edges-buttercream-cakes/
+
+- title: Icing cakes with sugarpaste
+  creator: Cakeflix (Paul Bradford)
+  technique: fondant
+  level: beginner
+  uk: true
+  description: A lesson series on preparing, rolling and covering round and square cakes in sugarpaste. Some lessons may need a Cakeflix membership.
+  url: https://www.cakeflix.com/online-cake-decorating-courses/icing-cakes-overview/
+
+- title: Covering a cake in fondant
+  creator: Sugar Geek Show
+  technique: fondant
+  level: beginner
+  description: Rolling, lifting and smoothing fondant for a flawless finish, with tips on air bubbles and sharp edges.
+  url: https://sugargeekshow.com/cake-decorating-basics-covering-cake-fondant/
+
+- title: Fondant on a square cake with sharp edges
+  creator: My Cake School
+  technique: fondant
+  level: intermediate
+  description: How to cover a ganached square cake in fondant and keep the corners crisp.
+  url: https://www.mycakeschool.com/how-to-apply-fondant-to-a-square-cake-and-how-to-achieve-sharp-edges-video/
+
+- title: Gingerbread house Christmas cake using moulds
+  creator: Katy Sue Designs
+  technique: fondant
+  level: beginner
+  uk: true
+  description: A festive cottage-style cake decorated with knitted texture, fir trees, bells and holly made in silicone moulds.
+  url: https://katysuedesigns.com/blogs/cake-decorating-blog/decorate-a-gingerbread-house-style-christmas-cake-using-moulds
+
+- title: How to stack tiered cakes (free lessons)
+  creator: Cakeflix (Paul Bradford)
+  technique: stacking
+  level: intermediate
+  uk: true
+  description: Free lessons on stacking round and square three-tier cakes safely, with fixes for common problems.
+  url: https://www.cakeflix.com/online-cake-decorating-courses/stacking-cakes-overview/
+
+- title: How to stack a wedding cake
+  creator: Anges de Sucre
+  technique: stacking
+  level: intermediate
+  uk: true
+  description: A step-by-step photo guide to dowelling and stacking, including how many dowels each tier needs.
+  url: https://angesdesucre.com/blogs/anges-de-sucre/how-to-stack-a-wedding-cake
+
+- title: Stacking a tiered cake
+  creator: The Vanilla Valley
+  technique: stacking
+  level: beginner
+  uk: true
+  description: An easy-to-follow explainer on how boards and dowels work together to hold up each tier.
+  url: https://thevanillavalley.co.uk/cakespiration/stacking-a-tiered-cake
+
+- title: The basics of tier stacking
+  creator: My Cake School
+  technique: stacking
+  level: beginner
+  description: A video showing how to stack a two-tier cake with supports and cake boards.
+  url: https://www.mycakeschool.com/simple-stacked-tiers/
+
+- title: Chocolate ganache drips, with ratios
+  creator: Sugar & Sparrow
+  technique: drips
+  level: beginner
+  description: Getting the ganache consistency right for clean drips, with test-drip tips.
+  url: https://sugarandsparrow.com/ganache-drip-cake-tips/
+
+- title: Chocolate drips that don't run to the bottom
+  creator: Chelsweets
+  technique: drips
+  level: beginner
+  description: A drip cake walkthrough with troubleshooting for drips that run too far.
+  url: https://chelsweets.com/chocolate-drip-cake/
+
+- title: Perfect drips with any chocolate
+  creator: Sugar Geek Show
+  technique: drips
+  level: beginner
+  description: Cream ratios for dark, milk and white chocolate drips, and how to apply them neatly.
+  url: https://sugargeekshow.com/chocolate-drip-recipe/
+
+- title: Simple sugarpaste roses, no tools needed
+  creator: British Sugarcraft Guild (Royal Voluntary Service)
+  technique: sugar-flowers
+  level: beginner
+  uk: true
+  description: An accredited Guild demonstrator shows how to make roses using just your hands and a plastic pocket.
+  url: https://virtualvillagehall.royalvoluntaryservice.org.uk/activity/simple-sugar-paste-roses
+
+- title: Gum paste ribbon roses
+  creator: Naomi Cakes
+  technique: sugar-flowers
+  level: beginner
+  description: A fast way to make sugar roses with very few cutters or tools.
+  url: https://naomicakes.com/easy-gum-paste-sugar-roses-tutorial/
+
+- title: How to make a sugar rose
+  creator: CakeJournal
+  technique: sugar-flowers
+  level: intermediate
+  description: A photo tutorial building a rose petal by petal with flower paste and a ball tool.
+  url: https://cakejournal.com/tutorials/how-to-make-a-sugar-rose/
+
+- title: Realistic gum paste rose
+  creator: Sugar Geek Show
+  technique: sugar-flowers
+  level: advanced
+  description: A detailed rose with realistic petals, for wedding and celebration cakes.
+  url: https://sugargeekshow.com/realistic-gumpaste-rose-tutorial/
+
+- title: Buttercream flowers with Russian piping tips
+  creator: Veena Azmanov
+  technique: piping
+  level: beginner
+  description: Piping whole flowers in one squeeze, the best buttercream to use, and fixes for petals that collapse.
+  url: https://veenaazmanov.com/russian-piping-tips-tutorial-buttercream-flowers/
+
+- title: How to make buttercream flowers
+  creator: Preppy Kitchen
+  technique: piping
+  level: intermediate
+  description: Piping roses and other flowers with petal tips, then transferring them to cakes and cupcakes.
+  url: https://preppykitchen.com/how-to-make-buttercream-flowers/
+
+- title: Two-toned frosting rose
+  creator: Sally's Baking Addiction
+  technique: piping
+  level: beginner
+  description: A quick two-colour rose swirl for cupcakes using a large star tip.
+  url: https://sallysbakingaddiction.com/how-to-pipe-a-two-toned-frosting-rose/
+
+- title: How to decorate sugar cookies
+  creator: Sally's Baking Addiction
+  technique: cookies
+  level: beginner
+  description: Four simple royal icing techniques, including outlining, flooding and layering.
+  url: https://sallysbakingaddiction.com/decorated-sugar-cookies/
+
+- title: Beginner's guide to piping and flooding with royal icing
+  creator: The Cookie Countess
+  technique: cookies
+  level: beginner
+  description: Getting royal icing consistency right for piping details and flooding.
+  url: https://www.thecookiecountess.com/blogs/recipes-and-tutorials/beginners-guide-to-piping-and-flooding-with-royal-icing

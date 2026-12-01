@@ -84,7 +84,8 @@ def img(m, cls="ph"):
 
 
 def layout(title, body, active="", description=None, path="/"):
-    nav = [("/", "Home", "home")] + [(f"/{s}/", n, s) for s, n, _ in SECTIONS] + [("/about/", "About", "about")]
+    nav = ([("/", "Home", "home")] + [(f"/{s}/", n, s) for s, n, _ in SECTIONS]
+           + [("/tutorials/", "Tutorials", "tutorials"), ("/about/", "About", "about")])
     nav_html = "".join(
         f'<a href="{u}"{" class=\"on\" aria-current=\"page\"" if k == active else ""}>{e(n)}</a>' for u, n, k in nav)
     insta = (f'<a class="icon-link" href="{e(SITE["instagram"])}" aria-label="Cake News on Instagram">{INSTA_ICON}</a>'
@@ -224,6 +225,67 @@ def post_page(m):
     return layout(m["title"], body, m.get("section", ""), m.get("summary"), m["url"])
 
 
+TECHNIQUES = [("buttercream", "Buttercream"), ("fondant", "Fondant"), ("sugar-flowers", "Sugar flowers"),
+              ("piping", "Piping"), ("drips", "Drips"), ("stacking", "Stacking"), ("cookies", "Cookies")]
+LEVELS = [("beginner", "Beginner"), ("intermediate", "Intermediate"), ("advanced", "Advanced")]
+
+
+def tutorials_page():
+    path = ROOT / "content/tutorials.yaml"
+    items = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else []
+    tech_name, level_name = dict(TECHNIQUES), dict(LEVELS)
+    cards = []
+    for t in items:
+        uk = '<span class="tag uk">UK</span>' if t.get("uk") else ""
+        words = " ".join([t["title"], t["creator"], t["description"], tech_name[t["technique"]], t["level"]]).lower()
+        cards.append(
+            f'<a class="tut" href="{e(t["url"])}" rel="noopener" target="_blank" data-tech="{e(t["technique"])}" '
+            f'data-level="{e(t["level"])}" data-words="{e(words)}">'
+            f'<span class="tags"><span class="tag">{e(tech_name[t["technique"]])}</span>'
+            f'<span class="tag lvl">{e(level_name[t["level"]])}</span>{uk}</span>'
+            f'<span class="t">{e(t["title"])}</span><span class="by">by {e(t["creator"])}</span>'
+            f'<p>{e(t["description"])}</p><span class="go">View tutorial &rarr;</span></a>')
+    tech_btns = "".join(f'<button type="button" data-f="tech" data-v="{k}">{e(n)}</button>' for k, n in TECHNIQUES)
+    level_btns = "".join(f'<button type="button" data-f="level" data-v="{k}">{e(n)}</button>' for k, n in LEVELS)
+    intro = ("Free cake decorating tutorials from cake designers around the world, in one place. "
+             "Search for what you want to learn, and each link takes you to the creator's own tutorial.")
+    body = f"""<h1 class="page-title">Tutorials</h1><p class="page-intro">{e(intro)}</p>
+<div class="tut-tools">
+  <label class="sr" for="tut-q">Search tutorials</label>
+  <input id="tut-q" type="search" placeholder="Search tutorials, e.g. drip, sugar roses, stacking" autocomplete="off">
+  <div class="filters" role="group" aria-label="Technique"><button type="button" class="on" data-f="tech" data-v="">All techniques</button>{tech_btns}</div>
+  <div class="filters" role="group" aria-label="Level"><button type="button" class="on" data-f="level" data-v="">All levels</button>{level_btns}</div>
+  <p class="tut-count" aria-live="polite"></p>
+</div>
+<div class="tut-grid">{"".join(cards)}</div>
+<p class="empty" id="tut-none" hidden>No tutorials match that search yet. Try a different word.</p>
+<p class="tut-note">Made a tutorial you'd like listed? Tell us on <a href="{e(SITE["instagram"])}">Instagram @hellocakenews</a>.</p>
+<script>
+(function(){{
+  var q=document.getElementById('tut-q'),cards=[].slice.call(document.querySelectorAll('.tut')),
+      none=document.getElementById('tut-none'),count=document.querySelector('.tut-count'),f={{tech:'',level:''}};
+  function run(){{
+    var words=q.value.toLowerCase().split(/\\s+/).filter(Boolean),n=0;
+    cards.forEach(function(c){{
+      var ok=(!f.tech||c.dataset.tech===f.tech)&&(!f.level||c.dataset.level===f.level)&&
+        words.every(function(w){{return c.dataset.words.indexOf(w)>-1}});
+      c.hidden=!ok;if(ok)n++;
+    }});
+    none.hidden=n>0;count.textContent=n+(n===1?' tutorial':' tutorials');
+  }}
+  q.addEventListener('input',run);
+  [].forEach.call(document.querySelectorAll('.filters button'),function(b){{
+    b.addEventListener('click',function(){{
+      f[b.dataset.f]=b.dataset.v;
+      [].forEach.call(b.parentNode.children,function(x){{x.classList.toggle('on',x===b)}});run();
+    }});
+  }});
+  run();
+}})();
+</script>"""
+    return layout("Tutorials", body, "tutorials", intro, "/tutorials/")
+
+
 def plain_page(m):
     body = f'<article class="article"><h1>{e(m["title"])}</h1><div class="body">{m["html"]}</div></article>'
     return layout(m["title"], body, m["slug"], m.get("summary"), f"/{m['slug']}/")
@@ -245,6 +307,8 @@ def main():
     for s, n, intro in SECTIONS:
         write(f"{s}/index.html", section_page(s, n, intro, posts))
         urls.append(f"/{s}/")
+    write("tutorials/index.html", tutorials_page())
+    urls.append("/tutorials/")
     for m in posts:
         write(f"news/{m['slug']}/index.html", post_page(m))
         urls.append(m["url"])
