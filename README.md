@@ -20,7 +20,7 @@ section: new-products   # industry-news, new-products, events, competitions, tre
 summary: One or two sentences for the homepage.
 image: /images/example.jpg        # optional
 image_alt: What the photo shows    # optional
-image_credit: Photo: Kate Sartorius Cake Design   # optional
+image_credit: Photo: Photographer name   # optional
 source_name: Where the story came from
 source_url: https://...
 ---

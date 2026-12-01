@@ -21,7 +21,6 @@ SITE = {
     "url": "https://www.cakenews.co.uk",
     "description": "News, tips and inspiration for UK cake professionals.",
     "instagram": "https://www.instagram.com/hellocakenews/",
-    "kate_site": "https://www.kscakedesign.co.uk",
 }
 
 SECTIONS = [
@@ -35,10 +34,12 @@ SECTIONS = [
 SECTION_NAME = {s: n for s, n, _ in SECTIONS}
 HOME_ROWS = ["new-products", "events", "business-tips"]
 
-LOGO = ('<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" '
-        'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/>'
-        '<path d="M5 20v-6h14v6"/><path d="M7 14v-4h10v4"/><path d="M12 10V7"/>'
-        '<path d="M12 7c-1-1-1-2.5 0-3.5 1 1 1 2.5 0 3.5z"/></svg>')
+LOGO = ('<svg role="img" aria-label="Cake News" width="48" height="48" viewBox="0 0 120 120">'
+        '<circle cx="60" cy="60" r="60" fill="#A12A4E"/><g transform="translate(0 -11)">'
+        '<text x="60" y="76" text-anchor="middle" font-family="\'DM Serif Display\', Georgia, serif" font-size="46" fill="#FFF7F9">CN</text>'
+        '<rect x="24" y="81" width="72" height="6" rx="3" fill="#F3C4D2"/>'
+        '<path d="M53 87 Q60 89 67 87 L64 97 Q60 98.5 56 97 Z" fill="#F3C4D2"/>'
+        '<rect x="46" y="96" width="28" height="6" rx="3" fill="#F3C4D2"/></g></svg>')
 INSTA_ICON = ('<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
               'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/>'
               '<circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>')
@@ -126,7 +127,7 @@ def layout(title, body, active="", description=None, path="/"):
 <footer class="site-footer">
   <div class="wrap foot">
     <span>&copy; {year} Cake News &middot; www.cakenews.co.uk</span>
-    <nav aria-label="Footer"><a href="/about/">About</a><a href="/about/#advertise">Advertise</a>{insta_foot}<a href="{SITE['kate_site']}">Kate Sartorius Cake Design</a></nav>
+    <nav aria-label="Footer"><a href="/about/">About</a><a href="/about/#advertise">Advertise</a>{insta_foot}</nav>
   </div>
 </footer>
 </body>
