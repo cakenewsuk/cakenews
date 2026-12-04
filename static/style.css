@@ -126,3 +126,6 @@ h1,h2,h3{font-weight:400}
 .tag.lvl{background:#EAF2EC;color:var(--sage-dark)}
 .tag.uk{background:var(--ink);color:#fff}
 .tut-note{margin-top:28px;color:var(--muted)}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.ig-item .instagram-media{min-width:0!important;width:100%!important;max-width:100%!important;margin:0!important}
+@media (max-width:900px){.ig-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto}}

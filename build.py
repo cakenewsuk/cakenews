@@ -143,6 +143,22 @@ def signup_block():
 </section>"""
 
 
+def insta_block():
+    path = ROOT / "content/instagram.yaml"
+    urls = (yaml.safe_load(path.read_text(encoding="utf-8")) or [])[:3] if path.exists() else []
+    if not urls:
+        return ""
+    embeds = "".join(
+        f'<div class="ig-item"><blockquote class="instagram-media" data-instgrm-permalink="{e(u)}" data-instgrm-version="14">'
+        f'<a href="{e(u)}" rel="noopener" target="_blank">View this post on Instagram</a></blockquote></div>'
+        for u in urls)
+    return f"""<section class="ig">
+  <div class="row-head"><h2>Latest on Instagram</h2><a href="{e(SITE["instagram"])}" rel="noopener" target="_blank">Follow @hellocakenews</a></div>
+  <div class="ig-grid">{embeds}</div>
+</section>
+<script async src="https://www.instagram.com/embed.js"></script>"""
+
+
 def ad_block():
     return """<aside class="ad" aria-label="Advertising">
   <strong>Advertise with Cake News</strong>
@@ -190,6 +206,7 @@ def home(posts):
 </section>
 {ad_block()}
 {''.join(rows)}
+{insta_block()}
 {signup_block()}
 </div>"""
     return layout(SITE["name"], body, "home")
