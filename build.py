@@ -226,7 +226,8 @@ def post_page(m):
 
 
 TECHNIQUES = [("buttercream", "Buttercream"), ("fondant", "Fondant"), ("sugar-flowers", "Sugar flowers"),
-              ("piping", "Piping"), ("drips", "Drips"), ("stacking", "Stacking"), ("cookies", "Cookies")]
+              ("piping", "Piping"), ("drips", "Drips"), ("stacking", "Stacking"), ("cookies", "Cookies"),
+              ("ganache", "Ganache"), ("painting", "Painting & airbrush"), ("wafer-paper", "Wafer paper")]
 LEVELS = [("beginner", "Beginner"), ("intermediate", "Intermediate"), ("advanced", "Advanced")]
 
 
